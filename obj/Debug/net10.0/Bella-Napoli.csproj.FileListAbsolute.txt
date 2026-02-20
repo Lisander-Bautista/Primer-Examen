@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\bin\Debug\net10.0\Bella-Napoli.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\bin\Debug\net10.0\Bella-Napoli.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\bin\Debug\net10.0\Bella-Napoli.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\bin\Debug\net10.0\Bella-Napoli.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\bin\Debug\net10.0\Bella-Napoli.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\refint\Bella-Napoli.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\Bella-Napoli.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea Pizza bella Napoli\Bella-Napoli\obj\Debug\net10.0\ref\Bella-Napoli.dll
